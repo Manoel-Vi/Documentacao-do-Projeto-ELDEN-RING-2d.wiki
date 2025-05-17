@@ -27,6 +27,7 @@ Nesse novo mundo você enfrentará grandes inimigos, dragões, reinos, exército
 * Áreas fechadas para confrontos contra chefes.
 
 **Interface Gráfica:**
+* Resolução do jogo em tela cheia de 1366x768px
 * Barra de vida, stamnina e magia.
 * Telas de início/pausa/game over.
 * Visualização de locais por meio do mapa simples.
