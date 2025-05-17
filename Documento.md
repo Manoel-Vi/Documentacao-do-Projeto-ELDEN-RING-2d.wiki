@@ -42,13 +42,19 @@ Nesse novo mundo você enfrentará grandes inimigos, dragões, reinos, exército
 ## 3.Etapas de Entrega - Cronograma Detalhado
 
 ### Etapa 1 - 1º Bimestre
-Entrega da Documentação Completa
+* Entrega da Documentação Completa
 
 ### Etapa 2 - 2º Bimestre
-Personagem principal, com as mecânicas de ataque, combos, movimentação, especiais e pegar itens, tendo a possibilidade de usa-los com um sistema de inventario. 1/3 do mapa feito, junto com os inimigos das respectivas áreas.
+* Personagem principal, com as mecânicas de ataque, combos, movimentação, especiais e pegar itens
+* Sistema de inventario. 
+* 1/3 do mapa feito, junto com os inimigos das respectivas áreas.
 
 ### Etapa 3 - 3º Bimestre
-2/3 do mapa feito, mecânica de combo dos chefes, implementação das musicas ambientes e de locais específicos, inimigos das áreas completos e 
+* 2/3 do mapa feito
+* mecânica de combo dos chefes
+* implementação das musicas ambientes e de locais específicos
+* inimigos das áreas completos 
 
 ### Etapa 4 - 4º Bimestre
-Entrega do Projeto completo com todas as mecânicas colocadas. 
+* Testes de usabilidade.
+* Entrega do Projeto completo com todas as mecânicas colocadas. 
