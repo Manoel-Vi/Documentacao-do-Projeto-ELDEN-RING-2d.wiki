@@ -1,0 +1,53 @@
+Welcome to the Documentacao-do-Projeto-ELDEN-RING-2d wiki!
+# Documentação do Projeto: Elden Ring 2d com a Unity
+
+## 1. Visão Geral
+**Tecnologia Utilizada:** Unity + C# + C++
+
+**Descrição:** Um jogo inspirado em Elden Ring, que é um jogo 3d feito pela Fromsoftware, só que em um ambiente 2d, vai ser no estilo de jogo metroidvania, onde tem plataformas e o jogador tem como atacar os inimigos ao decorrer do jogo.
+
+**Objetivo:** Seguir a história do jogo original, implementar as mecânicas de jogos souls like, colocar ao mapa itens pegáveis e chefes de área, sendo menos pesado do que o jogo original podendo funciona em dispositivos simples.
+
+## 2.Descrição Detalhada do Projeto
+
+### -Jogo
+Elden Ring se passa em um universo de fantasia chamado Terras Intermédias, governado pela poderosa Árvore Áurea (Erdtree) e pela Ordem Dourada. O equilíbrio desse mundo foi quebrado quando o Anel Pristino foi estilhaçado.
+
+Você joga como um Maculado, um guerreiro exilado que retorna ao mundo após a queda da ordem, com o objetivo de coletar as grandes runas, restaurar o Elden Ring e talvez se tornar o novo Elden Lord.
+
+Nesse novo mundo você enfrentará grandes inimigos, dragões, reinos, exércitos, para no fim conseguir o poder para mudar o rumo da historia nas Terras Intermédias.
+### -Funcionalidades Principais
+**Motor do Jogo:**
+* Movimentação (esquerda, direita, rolar, pular).
+* Função de ataque e defesa.
+* Detecção de colisões.
+* Plataformas altas, paredes quebráveis.
+* Aumento de nível, por meio de status.
+* Geração de inimigos.
+* Áreas fechadas para confrontos contra chefes.
+
+**Interface Gráfica:**
+* Barra de vida, stamnina e magia.
+* Telas de início/pausa/game over.
+* Visualização de locais por meio do mapa simples.
+* Ambientação medieval de florestas e construções.
+* Aba de inventario do maculado.
+
+**Extras:**
+* Sons ambientes para diferentes locais.
+
+### -Arquitetura do Código
+
+## 3.Etapas de Entrega - Cronograma Detalhado
+
+### Etapa 1 - 1º Bimestre
+Entrega da Documentação Completa
+
+### Etapa 2 - 2º Bimestre
+Personagem principal, com as mecânicas de ataque, combos, movimentação, especiais e pegar itens, tendo a possibilidade de usa-los com um sistema de inventario. 1/3 do mapa feito, junto com os inimigos das respectivas áreas.
+
+### Etapa 3 - 3º Bimestre
+2/3 do mapa feito, mecânica de combo dos chefes, implementação das musicas ambientes e de locais específicos, inimigos das áreas completos e 
+
+### Etapa 4 - 4º Bimestre
+Entrega do Projeto completo com todas as mecânicas colocadas. 
