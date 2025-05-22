@@ -6,7 +6,7 @@ Welcome to the Documentacao-do-Projeto-ELDEN-RING-2d wiki!
 
 **Descrição:** Um jogo inspirado em Elden Ring, que é um jogo 3d feito pela Fromsoftware, só que em um ambiente 2d, vai ser no estilo de jogo metroidvania, onde tem plataformas e o jogador tem como atacar os inimigos ao decorrer do jogo.
 
-**Objetivo:** Seguir a história do jogo original, implementar as mecânicas de jogos souls like, colocar ao mapa itens pegáveis e chefes de área, sendo menos pesado do que o jogo original podendo funciona em dispositivos simples.
+**Objetivo:** Seguir a história do jogo original, implementar as mecânicas de jogos souls like, colocar ao mapa itens pegáveis e chefes de área, não ser tão pesado(em termos de tamanho de arquivos) e assim podendo ser jogado em dispositivos com memória ram media.
 
 ## 2.Descrição Detalhada do Projeto
 
