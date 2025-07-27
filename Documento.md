@@ -45,9 +45,9 @@ Nesse novo mundo você enfrentará grandes inimigos, dragões, reinos, exército
 * Entrega da Documentação Completa
 
 ### Etapa 2 - 2º Bimestre
-* Personagem principal, com as mecânicas de ataque, combos, movimentação, especiais e pegar itens
-* Sistema de inventario. 
-* 1/3 do mapa feito, junto com os inimigos das respectivas áreas.
+* Personagem principal, com as mecânicas de movimentação.
+* Primeira fase do jogo.
+* tela inicial.
 
 ### Etapa 3 - 3º Bimestre
 * 2/3 do mapa feito
