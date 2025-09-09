@@ -48,7 +48,11 @@ Nesse novo mundo você enfrentará grandes inimigos, dragões, reinos, exército
 * Personagem principal, com as mecânicas de movimentação.
 * Primeira fase do jogo.
 * tela inicial.
-Para Mais Informações Acesse esse link: https://drive.google.com/file/d/1c1Dkg5h8shMgy57qeKJNdHKp3k2_nyhC/view?usp=drive_link
+Para Mais Informações Acesse esses link: 
+Versão 1.0
+https://drive.google.com/file/d/1c1Dkg5h8shMgy57qeKJNdHKp3k2_nyhC/view?usp=drive_link
+Versão 1.1
+https://drive.google.com/file/d/1gINGouH8J3TmlzEP7YRnoY3WfKbuOgys/view?usp=sharing
 
 ### Etapa 3 - 3º Bimestre
 * 2/3 do mapa feito
