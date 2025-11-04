@@ -63,8 +63,15 @@ https://drive.google.com/file/d/1gINGouH8J3TmlzEP7YRnoY3WfKbuOgys/view?usp=shari
 * implementação das musicas ambientes e de locais específicos
 * inimigos(protótipo)
 
+Versão 2.0
+
 ### Etapa 4 - 4º Bimestre
 * personagem principal completo
 * sistema de menu
 * Testes de usabilidade.
 * Entrega do Projeto completo com todas as mecânicas colocadas. 
+
+### Coisas descartadas:
+* lista de sprites descartados:
+
+* Mapa original não será totalmente recriado( será recirado somente ate a parte do Margit, entrada do castelo)
