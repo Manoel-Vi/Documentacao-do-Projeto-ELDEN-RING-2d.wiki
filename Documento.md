@@ -2,7 +2,7 @@ Welcome to the Documentacao-do-Projeto-ELDEN-RING-2d wiki!
 # Documentação do Projeto: Elden Ring 2d com a Unity
 
 ## 1. Visão Geral
-**Tecnologia Utilizada:** Unity + C# + C++
+**Tecnologia Utilizada:** Unity + C#
 
 **Descrição:** Um jogo inspirado em Elden Ring, que é um jogo 3d feito pela Fromsoftware, só que em um ambiente 2d, vai ser no estilo de jogo metroidvania, onde tem plataformas e o jogador tem como atacar os inimigos ao decorrer do jogo.
 
@@ -28,7 +28,7 @@ Nesse novo mundo você enfrentará grandes inimigos, dragões, reinos, exército
 
 **Interface Gráfica:**
 * Resolução do jogo em tela cheia de 1366x768px
-* Barra de vida, stamnina e magia.
+* Barra de vida, estamina e magia.
 * Telas de início/pausa/game over.
 * Visualização de locais por meio do mapa simples.
 * Ambientação medieval de florestas e construções.
@@ -59,11 +59,12 @@ Versão 1.1
 https://drive.google.com/file/d/1gINGouH8J3TmlzEP7YRnoY3WfKbuOgys/view?usp=sharing
 
 ### Etapa 3 - 3º Bimestre
-* 2/3 do mapa feito
-* mecânica de combo dos chefes
+* personagem principal(com metade dos sprites colocados)
 * implementação das musicas ambientes e de locais específicos
-* inimigos das áreas completos 
+* inimigos(protótipo)
 
 ### Etapa 4 - 4º Bimestre
+* personagem principal completo
+* sistema de menu
 * Testes de usabilidade.
 * Entrega do Projeto completo com todas as mecânicas colocadas. 
