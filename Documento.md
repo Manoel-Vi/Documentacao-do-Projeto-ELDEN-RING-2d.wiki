@@ -65,6 +65,8 @@ https://drive.google.com/file/d/1gINGouH8J3TmlzEP7YRnoY3WfKbuOgys/view?usp=shari
 
 Versão 2.0
 
+https://drive.google.com/file/d/1mZ_39NnMO8JlvQ64knB1SR3A7jUU3Tob/view?usp=sharing
+
 ### Etapa 4 - 4º Bimestre
 * personagem principal completo
 * sistema de menu
