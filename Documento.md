@@ -76,5 +76,5 @@ https://drive.google.com/file/d/1mZ_39NnMO8JlvQ64knB1SR3A7jUU3Tob/view?usp=shari
 ### Coisas descartadas:
 * lista de sprites descartados:
 
-* Mapa original não será totalmente recriado( será recirado somente ate a parte depois do sentinela, a primeira igreja do jogo).
+* Mapa original não será totalmente recriado( será recriado somente ate a parte depois do sentinela, a primeira igreja do jogo).
 
