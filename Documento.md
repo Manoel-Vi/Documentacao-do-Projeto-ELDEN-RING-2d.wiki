@@ -69,6 +69,8 @@ https://drive.google.com/file/d/1mZ_39NnMO8JlvQ64knB1SR3A7jUU3Tob/view?usp=shari
 
 ### Etapa 4 - 4º Bimestre
 * personagem principal completo
+* intro do jogo
+* cenas relacionadas
 
 Versão 3.0
 
