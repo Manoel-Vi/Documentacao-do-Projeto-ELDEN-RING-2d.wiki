@@ -73,6 +73,10 @@ https://drive.google.com/file/d/1mZ_39NnMO8JlvQ64knB1SR3A7jUU3Tob/view?usp=shari
 * Testes de usabilidade.
 * Entrega do Projeto completo com todas as mecânicas colocadas. 
 
+Versão 3.0
+
+https://drive.google.com/file/d/1pI3LnG0Q8I7GgsLa96GC66i_jO6z9fbG/view?usp=drive_link
+
 ### Coisas descartadas:
 * lista de sprites descartados:
 
