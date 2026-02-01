@@ -69,9 +69,6 @@ https://drive.google.com/file/d/1mZ_39NnMO8JlvQ64knB1SR3A7jUU3Tob/view?usp=shari
 
 ### Etapa 4 - 4º Bimestre
 * personagem principal completo
-* sistema de menu
-* Testes de usabilidade.
-* Entrega do Projeto completo com todas as mecânicas colocadas. 
 
 Versão 3.0
 
