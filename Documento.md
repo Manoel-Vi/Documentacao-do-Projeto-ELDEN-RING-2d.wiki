@@ -76,6 +76,14 @@ Versão 3.0
 
 https://drive.google.com/file/d/1pI3LnG0Q8I7GgsLa96GC66i_jO6z9fbG/view?usp=drive_link
 
+Versão 3.1
+
+* Menu Jogador 50% completo
+* Iluminação dinâmica
+* Bugs de colisão corrigidos
+
+https://drive.google.com/file/d/1tEJtw2KsKlAmYOeNjEED2SInmfoIuAV5/view?usp=drive_link
+
 ### Coisas descartadas:
 * lista de sprites descartados:
 
