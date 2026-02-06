@@ -19,18 +19,18 @@ Nesse novo mundo você enfrentará grandes inimigos, dragões, reinos, exército
 ### -Funcionalidades Principais
 **Motor do Jogo:**
 * Movimentação (esquerda, direita, rolar, pular).
-* Função de ataque e defesa.
+* Função de ataque e defesa. (Não implementado)
 * Detecção de colisões.
-* Plataformas altas, paredes quebráveis.
+* Plataformas altas, paredes quebráveis. (Não implementado)
 * Aumento de nível, por meio de status.
-* Geração de inimigos.
-* Áreas fechadas para confrontos contra chefes.
+* Geração de inimigos. (Não implementado)
+* Áreas fechadas para confrontos contra chefes. (Não implementado)
 
 **Interface Gráfica:**
 * Resolução do jogo em tela cheia de 1366x768px
 * Barra de vida, estamina e magia.
 * Telas de início/pausa/game over.
-* Visualização de locais por meio do mapa simples.
+* Visualização de locais por meio do mapa simples. (Não implementado)
 * Ambientação medieval de florestas e construções.
 * Aba de inventario do maculado.
 
@@ -38,6 +38,56 @@ Nesse novo mundo você enfrentará grandes inimigos, dragões, reinos, exército
 * Sons ambientes para diferentes locais.
 
 ### -Arquitetura do Código
+## Player:
+* CameraControle.cs
+* ControlarAnimacao.cs
+* ControlarBarraDeInventario.cs
+* HotbarControler.cs
+* LevandoDano.cs
+* MovimentacaoJogador.cs
+* SalvarPersonagem.cs
+* SubirEscada.cs
+### Inventario:
+* Inventario.cs
+* ItemInventario.cs
+* SlotInventario.cs
+### Barra de Status:
+#### Vida:
+* BarraDeVida.cs
+* GerenciadorVida.cs
+* VidaUi.cs
+#### Energia:
+* BarraDeEnergia.cs
+* GerenciadorEnergia.cs
+* EnergiaUi.cs
+#### Mana:
+* BarraDeMana.cs
+* GerenciadorMana.cs
+* ManaUi.cs
+#### Level:
+* BarraDeLevel.cs
+* GerenciadorLevel.cs
+* LevelUi.cs
+## Inimigos:
+* InimigoPatrulha.cs
+
+## Menu Principal:
+* ControlarSom.cs
+* ControleVoz.cs
+* EscreverIntro.cs
+* MenuPause.cs
+* MenuPrincipal.cs
+* PainelMenu.cs
+* PainelCreditos.cs
+* PainelOpcoes.cs
+
+## Outros:
+* AvancarFase.cs
+* ContadorFPS.cs
+* Item.cs
+* MovimentacaoBase.cs
+* PegarItem.cs
+* SalvarCamera.cs
 
 ## 3.Etapas de Entrega - Cronograma Detalhado
 
@@ -84,8 +134,17 @@ Versão 3.1
 
 https://drive.google.com/file/d/1tEJtw2KsKlAmYOeNjEED2SInmfoIuAV5/view?usp=drive_link
 
+Versão Final 
+* segunda fase imcompleta
+* inventario com alguns erros
+* capacidade de pegar itens do chão
+
+Executavel: https://drive.google.com/file/d/1wzkhAAKKDmLHU3HYLFuW0vG1fRMQoTPv/view?usp=drive_link
+
+https://drive.google.com/file/d/1XSzz_L7phmsZJkuYMWOYq7g9lP9B6BLW/view?usp=drive_link
+
 ### Coisas descartadas:
 * lista de sprites descartados:
-
+* Obs: do que foi planejado, (mal planejamento por minha parte) não foi entregue o que eu queria infelizmente.
 * Mapa original não será totalmente recriado( será recriado somente ate a parte depois da caverna de tutorial - imagem de Limgrave).
 
